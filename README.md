@@ -135,7 +135,7 @@ FinSight-Financial-Analytics/
 - **README.md:** Provides an overview of the project, methodology, and key findings.
   ## Author & Contact
 
-**Author:** [Ayanleye Pelumi.M]  
+**Author:** Ayanleye Pelumi.M 
 **Role:** Financial Data Analyst | Power BI Developer
 
 **Connect with me:**
